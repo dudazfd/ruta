@@ -1,0 +1,38 @@
+name: ruta
+description: "Ruta — Sua rota, do seu jeito. Aplicativo de mobilidade urbana (Passageiro e Motorista)."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.6.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Ícones padrão do iOS
+  cupertino_icons: ^1.0.8
+
+  # Mapa com tiles gratuitos do OpenStreetMap (sem API key)
+  flutter_map: ^8.1.1
+  latlong2: ^0.9.1
+
+  # Rota real (OSRM público) e busca de endereços (Nominatim) — sem API key
+  http: ^1.2.2
+
+  # Banco de dados local (persistência no aparelho)
+  shared_preferences: ^2.3.3
+
+  # Compartilhamento nativo (WhatsApp, Telegram, SMS, e-mail...)
+  share_plus: ^11.0.0
+
+  # Tipografia do Ruta (Plus Jakarta Sans)
+  google_fonts: ^6.2.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
