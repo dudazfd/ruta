@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>Sua rota, do seu jeito.</b><br>
-  App de mobilidade urbana em Flutter com modo Passageiro e modo Motorista, preço fechado, carona compartilhada e motoristas sem comissão.
+  App de mobilidade urbana com mapa, rota real e preço fechado, carona compartilhada, motoristas favoritos e corridas silenciosas e pet-friendly.
 </p>
 
 <p align="center">
